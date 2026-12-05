@@ -1,5 +1,5 @@
 # Continuous integration needs these only. It does not need PyTorch.
-fastapi==0.165.1
+fastapi==0.165.2
 uvicorn==0.55.0
 httpx==0.29.0
 pytest==9.2.0
